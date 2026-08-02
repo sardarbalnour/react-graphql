@@ -1,14 +1,14 @@
 import { gql } from "@apollo/client";
 
 const CREATE_USER = gql`
-  mutation {
+  mutation createUser(
+    $name: String!
+    $username: String!
+    $email: String!
+    $phone: String!
+  ) {
     createUser(
-      input: {
-        username: "aboutsardar"
-        name: "sardar"
-        email: "bajhdwqah@.x,x"
-        phone: "09909998877"
-      }
+      input: { username: $username, name: $name, email: $email, phone: $phone }
     ) {
       id
       name
