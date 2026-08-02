@@ -1,24 +1,6 @@
-import { gql } from "@apollo/client";
 import { useQuery } from "@apollo/client/react";
 
-const GET_USERS = gql`
-  query {
-    users {
-      data {
-        id
-        name
-        email
-        phone
-        todos {
-          data {
-            title
-            completed
-          }
-        }
-      }
-    }
-  }
-`;
+import { GET_USERS } from "../graphql/queries";
 
 function Users() {
   const { loading, data, error } = useQuery(GET_USERS);

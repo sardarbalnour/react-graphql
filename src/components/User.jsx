@@ -1,16 +1,7 @@
 import { useState } from "react";
-import { gql } from "@apollo/client";
 import { useQuery } from "@apollo/client/react";
 
-const GET_USER = gql`
-  query getUser($id: ID!) {
-    user(id: $id) {
-      id
-      name
-      phone
-    }
-  }
-`;
+import { GET_USER } from "../graphql/queries";
 
 function User() {
   const [id, setId] = useState(1);
