@@ -1,4 +1,5 @@
 import CreateUser from "./components/CreateUser";
+import DeleteUser from "./components/DeleteUser";
 import UpdateUser from "./components/UpdateUser";
 import User from "./components/User";
 import UserOnClick from "./components/UserOnClick";
@@ -12,7 +13,8 @@ function App() {
       {/* <User /> */}
       {/* <UserOnClick /> */}
       {/* <CreateUser /> */}
-      <UpdateUser />
+      {/* <UpdateUser /> */}
+      <DeleteUser />
     </>
   );
 }
